@@ -1,0 +1,1 @@
+Cleaned and standardised 1,000+ records, identifying duplicates, inconsistencies and data-quality issues. Used CTEs and window functions to analyse trends and calculate rolling totals for data-driven insights.
